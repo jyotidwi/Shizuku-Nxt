@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-20",
+  "generated": "2026-11-06",
   "contributors": [
     {
       "name": "Rikka",
@@ -17,7 +17,7 @@
       "name": "Rushi Ranpise",
       "login": "rushiranpise",
       "avatarUrl": "https://avatars.githubusercontent.com/u/37355997?v=4",
-      "commits": 483,
+      "commits": 549,
       "areas": [
         "APP",
         "I18N",
@@ -250,6 +250,18 @@
       ]
     },
     {
+      "name": "danko",
+      "login": "last-doc-x",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/222331475?v=4",
+      "commits": 3,
+      "areas": [
+        "I18N"
+      ],
+      "languages": [
+        "ru"
+      ]
+    },
+    {
       "name": "gidano",
       "login": "gidano",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4068977?v=4",
@@ -383,6 +395,18 @@
       "languages": [
         "ta"
       ]
+    },
+    {
+      "name": "João Santos",
+      "login": "j0p3s",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/49688635?v=4",
+      "commits": 2,
+      "areas": [
+        "APP",
+        "SERVER",
+        "ADB"
+      ],
+      "languages": []
     },
     {
       "name": "Kr328",
@@ -604,6 +628,18 @@
       "languages": [
         "ar"
       ]
+    },
+    {
+      "name": "miui",
+      "login": "miuiadmin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/33443359?v=4",
+      "commits": 2,
+      "areas": [
+        "APP",
+        "I18N",
+        "DOCS"
+      ],
+      "languages": []
     },
     {
       "name": "salehaliii",
